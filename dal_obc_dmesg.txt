@@ -1,0 +1,380 @@
+root@dal-obc:~# dmesg
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 6.12.48-linux4microchip-2025.10-rc5 (oe-user@oe-host) (arm-mchp-linux-gnueabi-gcc (GCC) 13.3.0, GNU ld (GNU Binutils) 2.42.0.20240723) #1 Fri Nov 14 17:47:11 UTC 2025
+[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c53c7d
+[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache
+[    0.000000] OF: fdt: Machine model: Microchip SAMA7G5-EK
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] cma: Reserved 192 MiB at 0x90000000 on node -1
+[    0.000000] Zone ranges:
+[    0.000000]   Normal   [mem 0x0000000060000000-0x000000008fffffff]
+[    0.000000]   HighMem  [mem 0x0000000090000000-0x000000009fffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000060000000-0x000000009fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000060000000-0x000000009fffffff]
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] CPU: All CPU(s) started in SVC mode.
+[    0.000000] pcpu-alloc: s0 r0 d32768 u32768 alloc=1*32768
+[    0.000000] pcpu-alloc: [0] 0
+[    0.000000] Kernel command line: console=ttyS0,115200 root=/dev/mmcblk1p2 rootfstype=ext4 rw rootwait atmel.pm_modes=standby,ulp0 cma=192m
+[    0.000000] Dentry cache hash table entries: 131072 (order: 7, 524288 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 262144
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS: 16, nr_irqs: 16, preallocated irqs: 16
+[    0.000000] PIT64B: using clk=gclk with prescaler 0, freq=5000000 [Hz]
+[    0.000000] PIT64B: using clk=gclk with prescaler 0, freq=5000000 [Hz]
+[    0.000000] clocksource: pit64b: mask: 0xffffffffffffffff max_cycles: 0x127350b88, max_idle_ns: 440795202120 ns
+[    0.000002] sched_clock: 64 bits at 5MHz, resolution 200ns, wraps every 4398046511100ns
+[    0.000018] Switching to timer-based delay loop, resolution 200ns
+[    0.000234] clocksource: timer@e2814000: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 305801671480 ns
+[    0.000275] sched_clock: 32 bits at 6MHz, resolution 160ns, wraps every 343597383600ns
+[    0.000289] Switching to timer-based delay loop, resolution 160ns
+[    0.000596] Console: colour dummy device 80x30
+[    0.000656] Calibrating delay loop (skipped), value calculated using timer frequency.. 12.50 BogoMIPS (lpj=62500)
+[    0.000678] CPU: Testing write buffer coherency: ok
+[    0.000736] pid_max: default: 32768 minimum: 301
+[    0.000952] Mount-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.000976] Mountpoint-cache hash table entries: 2048 (order: 1, 8192 bytes, linear)
+[    0.002860] Setting up static identity map for 0x60100000 - 0x60100060
+[    0.003295] Memory: 829232K/1048576K available (8192K kernel code, 439K rwdata, 1668K rodata, 1024K init, 156K bss, 21148K reserved, 196608K cma-reserved, 65472K highmem)
+[    0.003796] devtmpfs: initialized
+[    0.016726] VFP support v0.3: implementor 41 architecture 2 part 30 variant 7 rev 5
+[    0.017022] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.017049] futex hash table entries: 256 (order: -1, 3072 bytes, linear)
+[    0.025681] pinctrl core: initialized pinctrl subsystem
+[    0.027732] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.038258] DMA: preallocated 256 KiB pool for atomic coherent allocations
+[    0.039605] thermal_sys: Registered thermal governor 'step_wise'
+[    0.039637] cpuidle: using governor menu
+[    0.052218] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/csi2dc@e1404000
+[    0.052261] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/flexcom@e281c000/i2c@600/camera@36
+[    0.052312] /soc/csi2dc@e1404000: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.052336] /soc/csi2dc@e1404000: Fixed dependency cycle(s) with /soc/xisc@e1408000
+[    0.052378] /soc/xisc@e1408000: Fixed dependency cycle(s) with /soc/csi2dc@e1404000
+[    0.052751] /soc/flexcom@e281c000/i2c@600/camera@36: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.057533] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/csi2dc@e1404000
+[    0.057574] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/flexcom@e281c000/i2c@600/camera@36
+[    0.057966] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/csi2dc@e1404000
+[    0.058063] /soc/csi2dc@e1404000: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.058157] /soc/csi2dc@e1404000: Fixed dependency cycle(s) with /soc/xisc@e1408000
+[    0.058327] /soc/csi2dc@e1404000: Fixed dependency cycle(s) with /soc/xisc@e1408000
+[    0.058427] /soc/xisc@e1408000: Fixed dependency cycle(s) with /soc/csi2dc@e1404000
+[    0.062123] /soc/flexcom@e281c000/i2c@600/camera@36: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.068828] AT91: PM: standby: standby, suspend: ulp0
+[    0.074857] at_xdmac e2808000.dma-controller: 32 channels, mapped at 0x(ptrval)
+[    0.077705] at_xdmac e280c000.dma-controller: 32 channels, mapped at 0x(ptrval)
+[    0.078711] at_xdmac e1200000.dma-controller: 8 channels, mapped at 0x(ptrval)
+[    0.078734] at_xdmac e1200000.dma-controller: controller in mem2mem mode.
+[    0.079798] AT91: Detected SoC family: sama7g5
+[    0.079815] AT91: Detected SoC: sama7g54, revision 1
+[    0.080558] SCSI subsystem initialized
+[    0.080831] usbcore: registered new interface driver usbfs
+[    0.080883] usbcore: registered new interface driver hub
+[    0.080932] usbcore: registered new device driver usb
+[    0.081710] mc: Linux media interface: v0.10
+[    0.081789] videodev: Linux video capture interface: v2.00
+[    0.081836] pps_core: LinuxPPS API ver. 1 registered
+[    0.081844] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.081865] PTP clock support registered
+[    0.085340] clocksource: Switched to clocksource pit64b
+[    0.097821] NET: Registered PF_INET protocol family
+[    0.098147] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.100713] tcp_listen_portaddr_hash hash table entries: 1024 (order: 0, 4096 bytes, linear)
+[    0.100756] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.100774] TCP established hash table entries: 8192 (order: 3, 32768 bytes, linear)
+[    0.100859] TCP bind hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.101020] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.101157] UDP hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.101196] UDP-Lite hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.101404] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.102100] RPC: Registered named UNIX socket transport module.
+[    0.102118] RPC: Registered udp transport module.
+[    0.102123] RPC: Registered tcp transport module.
+[    0.102127] RPC: Registered tcp-with-tls transport module.
+[    0.102132] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[    0.103377] workingset: timestamp_bits=30 max_order=18 bucket_order=0
+[    0.104524] bounce: pool size: 64 pages
+[    0.104564] io scheduler mq-deadline registered
+[    0.104575] io scheduler kyber registered
+[    0.104598] io scheduler bfq registered
+[    0.113623] gpio gpiochip0: Static allocation of GPIO base is deprecated, use dynamic allocation.
+[    0.115824] pinctrl-at91-pio4 e0014000.pinctrl: atmel pinctrl initialized
+[    0.123245] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.132181] random: crng init done
+[    0.132804] brd: module loaded
+[    0.138868] loop: module loaded
+[    0.141297] atmel_usart_serial.0.auto: ttyS2 at MMIO 0xe1818200 (irq = 162, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.143191] at91_i2c e181c600.i2c: can't get DMA channel, continue without DMA support
+[    0.143219] at91_i2c e181c600.i2c: Using FIFO (32 data)
+[    0.144129] at91_i2c e181c600.i2c: AT91 i2c bus driver (hw version: 0x820).
+[    0.146135] atmel_usart_serial.1.auto: ttyS0 at MMIO 0xe1824200 (irq = 164, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.146198] printk: legacy console [ttyS0] enabled
+[    0.744141] atmel_usart_serial atmel_usart_serial.2.auto: Using FIFO (32 data)
+[    0.750728] atmel_usart_serial.2.auto: ttyS3 at MMIO 0xe2018200 (irq = 165, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.763256] atmel_usart_serial atmel_usart_serial.3.auto: Using FIFO (32 data)
+[    0.769832] atmel_usart_serial.3.auto: ttyS5 at MMIO 0xe2024200 (irq = 166, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.780993] atmel_usart_serial atmel_usart_serial.4.auto: Using FIFO (16 data)
+[    0.787560] atmel_usart_serial.4.auto: ttyS4 at MMIO 0xe2818200 (irq = 167, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.798198] /soc/flexcom@e281c000/i2c@600/camera@36: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.807321] at91_i2c e281c600.i2c: can't get DMA channel, continue without DMA support
+[    0.813903] at91_i2c e281c600.i2c: Using FIFO (32 data)
+[    0.818460] /soc/csi2host@e1400000: Fixed dependency cycle(s) with /soc/flexcom@e281c000/i2c@600/camera@36
+[    0.826926] /soc/flexcom@e281c000/i2c@600/camera@36: Fixed dependency cycle(s) with /soc/csi2host@e1400000
+[    0.835564] /soc/flexcom@e281c000/i2c@600/camera@36: Fixed dependency cycle(s) with /soc/flexcom@e281c000/i2c@600/camera@36/camera-clk
+[    0.846414] at91_i2c e281c600.i2c: AT91 i2c bus driver (hw version: 0x820).
+[    0.853659] atmel_usart_serial atmel_usart_serial.5.auto: Using FIFO (16 data)
+[    0.860267] atmel_usart_serial.5.auto: ttyS1 at MMIO 0xe2820200 (irq = 169, base_baud = 12500000) is a ATMEL_SERIAL
+[    0.876472] atmel_spi e201c400.spi: Using dma0chan0 (tx) and dma0chan1 (rx) for DMA transfers
+[    0.883758] atmel_spi e201c400.spi: Using FIFO (32 data)
+[    0.888609] atmel_spi e201c400.spi: Atmel SPI Controller version 0x401 at 0xe201c400 (irq 170)
+[    0.896846] atmel_spi e2020400.spi: Using dma0chan2 (tx) and dma0chan3 (rx) for DMA transfers
+[    0.904117] atmel_spi e2020400.spi: Using FIFO (32 data)
+[    0.909018] atmel_spi e2020400.spi: Atmel SPI Controller version 0x401 at 0xe2020400 (irq 171)
+[    0.917313] atmel_spi e2824400.spi: Using dma0chan4 (tx) and dma0chan5 (rx) for DMA transfers
+[    0.924596] atmel_spi e2824400.spi: Using FIFO (32 data)
+[    0.929380] atmel_spi e2824400.spi: Atmel SPI Controller version 0x401 at 0xe2824400 (irq 172)
+[    0.939729] CAN device driver interface
+[    0.943456] m_can_platform e0828000.can: m_can device registered (irq=173, version=32)
+[    0.951257] m_can_platform e082c000.can: m_can device registered (irq=174, version=32)
+[    0.959313] usbcore: registered new interface driver asix
+[    0.963424] usbcore: registered new interface driver ax88179_178a
+[    0.968261] usbcore: registered new interface driver cdc_ether
+[    0.972781] usbcore: registered new interface driver net1080
+[    0.977160] usbcore: registered new interface driver cdc_subset
+[    0.981780] usbcore: registered new interface driver zaurus
+[    0.986106] usbcore: registered new interface driver cdc_ncm
+[    0.990458] usbcore: registered new interface driver r8153_ecm
+[    0.995375] atmel-ehci 500000.ehci: EHCI Host Controller
+[    0.999360] atmel-ehci 500000.ehci: new USB bus registered, assigned bus number 1
+[    1.006356] atmel-ehci 500000.ehci: irq 175, io mem 0x00500000
+[    1.025375] atmel-ehci 500000.ehci: USB 2.0 started, EHCI 1.00
+[    1.030723] usb usb1: New USB device found, idVendor=1d6b, idProduct=0002, bcdDevice= 6.12
+[    1.037691] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    1.043585] usb usb1: Product: EHCI Host Controller
+[    1.047173] usb usb1: Manufacturer: Linux 6.12.48-linux4microchip-2025.10-rc5 ehci_hcd
+[    1.053787] usb usb1: SerialNumber: 500000.ehci
+[    1.057770] hub 1-0:1.0: USB hub found
+[    1.060215] hub 1-0:1.0: 3 ports detected
+[    1.064295] usbcore: registered new interface driver cdc_acm
+[    1.068661] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+[    1.075784] usbcore: registered new interface driver uas
+[    1.079824] usbcore: registered new interface driver usb-storage
+[    1.084603] usbcore: registered new interface driver usbserial_generic
+[    1.089867] usbserial: USB Serial support registered for generic
+[    1.094560] usbcore: registered new interface driver ch341
+[    1.098755] usbserial: USB Serial support registered for ch341-uart
+[    1.103715] usbcore: registered new interface driver cp210x
+[    1.107987] usbserial: USB Serial support registered for cp210x
+[    1.112616] usbcore: registered new interface driver ftdi_sio
+[    1.117054] usbserial: USB Serial support registered for FTDI USB Serial Device
+[    1.123112] usbcore: registered new interface driver pl2303
+[    1.127389] usbserial: USB Serial support registered for pl2303
+[    1.156074] at91_rtc e001d0a8.rtc: registered as rtc0
+[    1.159843] at91_rtc e001d0a8.rtc: setting system clock to 2017-01-01T00:00:05 UTC (1483228805)
+[    1.167261] at91_rtc e001d0a8.rtc: AT91 Real Time Clock driver.
+[    1.172887] rtc-at91sam9 e001d020.rtc: rtc1: SET TIME!
+[    1.177026] rtc-at91sam9 e001d020.rtc: registered as rtc1
+[    1.181330] i2c_dev: i2c /dev entries driver
+[    1.185577] microchip-sama7g5-xisc e1408000.xisc: Microchip XISC version 220
+[    1.191924] microchip-csi2dc e1404000.csi2dc: Microchip CSI2DC version 145
+[    1.198502] at91-reset e001d000.reset-controller: Starting after RTC wakeup
+[    1.209846] cpufreq: cpufreq_online: CPU0: Running at unlisted initial frequency: 799999 KHz, changing to: 800000 KHz
+[    1.225734] sdhci: Secure Digital Host Controller Interface driver
+[    1.230569] sdhci: Copyright(c) Pierre Ossman
+[    1.233620] sdhci-pltfm: SDHCI platform and OF driver helper
+[    1.238596] atmel_aes e1810000.crypto: version: 0x702
+[    1.244752] atmel_aes e1810000.crypto: Atmel AES - Using dma0chan6, dma0chan7 for DMA transfers
+[    1.252789] atmel_sha e1814000.crypto: version: 0x700
+[    1.257128] atmel_sha e1814000.crypto: using dma0chan8 for DMA transfers
+[    1.262559] atmel_sha e1814000.crypto: Atmel SHA1/SHA256/SHA224/SHA384/SHA512
+[    1.268938] atmel_tdes e2014000.crypto: version: 0x803
+[    1.273257] atmel_tdes e2014000.crypto: using dma0chan9, dma0chan10 for DMA transfers
+[    1.279832] atmel_tdes e2014000.crypto: Atmel DES/TDES
+[    1.288992] mchp-otpc e8c00000.efuse: Cannot access OTP memory !
+[    1.293667] mchp-otpc e8c00000.efuse: Boot packet not configured & Emulation mode not enabled !
+[    1.301829] NET: Registered PF_INET6 protocol family
+[    1.306693] Segment Routing with IPv6
+[    1.309042] In-situ OAM (IOAM) with IPv6
+[    1.311698] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.316967] NET: Registered PF_PACKET protocol family
+[    1.320691] can: controller area network core
+[    1.323763] NET: Registered PF_CAN protocol family
+[    1.327261] can: raw protocol
+[    1.328867] can: broadcast manager protocol
+[    1.331746] can: netlink gateway - max_hops=1
+[    1.358585] sama7-usb-phy utmi:phy@0: probed
+[    1.361796] sama7-usb-phy utmi:phy@1: probed
+[    1.364890] sama7-usb-phy utmi:phy@2: probed
+[    1.369504] at91_ohci 400000.ohci: USB Host Controller
+[    1.373321] at91_ohci 400000.ohci: new USB bus registered, assigned bus number 2
+[    1.379797] at91_ohci 400000.ohci: irq 175, io mem 0x00400000
+[    1.410432] mmc0: SDHCI controller on e1204000.mmc [e1204000.mmc] using ADMA
+[    1.416286] mmc1: SDHCI controller on e1208000.mmc [e1208000.mmc] using ADMA
+[    1.439441] usb usb2: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 6.12
+[    1.446405] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    1.452301] usb usb2: Product: USB Host Controller
+[    1.455802] usb usb2: Manufacturer: Linux 6.12.48-linux4microchip-2025.10-rc5 ohci_hcd
+[    1.462416] usb usb2: SerialNumber: at91
+[    1.465808] hub 2-0:1.0: USB hub found
+[    1.468390] hub 2-0:1.0: 3 ports detected
+[    1.472544] at91-sama5d2_adc e1000000.adc: Failed to read calibration data!
+[    1.480773] at91-sama5d2_adc e1000000.adc: setting up trigger as external_rising
+[    1.486913] at91-sama5d2_adc e1000000.adc: version: a03
+[    1.491835] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+[    1.498930] input: dal-gpio-keys as /devices/platform/dal-gpio-keys/input/input1
+[    1.506023] clk: Disabling unused clocks
+[    1.509766] atmel_usart_serial atmel_usart_serial.1.auto: using dma1chan0 for rx DMA transfers
+[    1.517308] atmel_usart_serial atmel_usart_serial.1.auto: using dma1chan1 for tx DMA transfers
+[    1.524823] Waiting for root device /dev/mmcblk1p2...
+[    1.530184] mmc1: new high speed SDXC card at address d555
+[    1.535344] mmcblk1: mmc1:d555 SA128 119 GiB
+[    1.540555]  mmcblk1: p1 p2 p3
+[    1.554390] mmc0: new DDR MMC card at address 0001
+[    1.558887] mmcblk0: mmc0:0001 R1J56L 14.7 GiB
+[    1.564325] mmcblk0boot0: mmc0:0001 R1J56L 8.00 MiB
+[    1.569839] mmcblk0boot1: mmc0:0001 R1J56L 8.00 MiB
+[    1.575233] mmcblk0rpmb: mmc0:0001 R1J56L 4.00 MiB, chardev (247:0)
+[    1.653145] EXT4-fs (mmcblk1p2): recovery complete
+[    1.659140] EXT4-fs (mmcblk1p2): mounted filesystem 1ac23234-15c0-4b74-a483-9c84fbb33f17 r/w with ordered data mode. Quota mode: disabled.
+[    1.670314] VFS: Mounted root (ext4 filesystem) on device 179:2.
+[    1.675645] devtmpfs: mounted
+[    1.678481] Freeing unused kernel image (initmem) memory: 1024K
+[    1.683178] Run /sbin/init as init process
+[    1.685919]   with arguments:
+[    1.685927]     /sbin/init
+[    1.685933]   with environment:
+[    1.685937]     HOME=/
+[    1.685944]     TERM=linux
+[    2.102972] systemd[1]: RTC configured in localtime, applying delta of 0 minutes to system time.
+[    2.110553] systemd[1]: System time before build time, advancing clock.
+[    2.141696] systemd[1]: Inserted module 'autofs4'
+[    3.708575] systemd[1]: systemd-journald.service: unit configures an IP firewall, but the local system does not support BPF/cgroup firewalling.
+[    3.745432] systemd[1]: systemd-journald.service: (This warning is only shown for the first unit using IP firewalling.)
+[    3.885466] systemd-journald[79]: Collecting audit messages is disabled.
+[    4.028971] atmel_usba_udc 200000.gadget: MMIO registers at [mem 0xe0814000-0xe08143ff] mapped at cf14c4c8
+[    4.037407] atmel_usba_udc 200000.gadget: FIFO at [mem 0x00200000-0x002fffff] mapped at b486047b
+[    4.147455] tca6416-sensor 1-0020: Probing TCA6416 sensor switcher
+[    4.160873] tca6416-sensor 1-0020: Failed to write reg 0x06: -121
+[    4.165768] tca6416-sensor 1-0020: Init reset failed, continuing anyway
+[    4.195294] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.232881] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.257349] EXT4-fs (mmcblk1p2): re-mounted 1ac23234-15c0-4b74-a483-9c84fbb33f17.
+[    4.297100] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.325451] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.355266] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.393580] tca6416-sensor 1-0020: Failed to write reg 0x03: -121
+[    4.414473] tca6416-sensor 1-0020: Failed to write reg 0x02: -121
+[    4.439856] tca6416-sensor 1-0020: Failed to write reg 0x02: -121
+[    4.467248] tca6416-sensor 1-0020: Failed to write reg 0x02: -121
+[    4.506076] tca6416-sensor 1-0020: Failed to write reg 0x02: -121
+[    4.530178] tca6416-sensor 1-0020: Sensor U1 enabled
+[    4.533804] tca6416-sensor 1-0020: TCA6416 sensor switcher initialized (default: sensor 0)
+[    4.605168] pca9544-switch 1-0070: Probing PCA9544 lane switcher
+[    4.621166] pca9544-switch 1-0070: Failed to switch to channel 0: -121
+[    4.626419] pca9544-switch 1-0070: Init channel 0 failed (-121), will retry on use
+[    4.632612] pca9544-switch 1-0070: PCA9544 lane switcher initialized (default: lane 0)
+[    4.747825] ar2020 1-0036: --> [AR2020/ar2020] [HieuCao Linux4Microchip Probing ver 1.0.2 ...]
+[    4.755392] ar2020 1-0036: AR2020-SAM, Finding I2C @ address: 0x36
+[    4.863359] EXT4-fs (mmcblk1p2): resizing filesystem from 1310720 to 1310720 blocks
+[    4.875304] ar2020 1-0036: Error reading reg 0x0016: -121
+[    4.879363] ar2020 1-0036: error -EREMOTEIO: failed to read chip id 653
+[    4.884653] ar2020 1-0036: Chip identify failed (-121), continuing anyway
+[    4.947655] systemd-journald[79]: Received client request to flush runtime journal.
+[    4.955415] ar2020 1-0036: AR2020-SAM, V4L2 subdev registered successfully
+[    7.954488] dw-dphy e1400040.dphy: Probing dphy finished
+[    8.000474] dw-csi e1400000.csi2host: DW MIPI CSI-2 Host registered successfully HW v1.30
+[    8.101830] microchip-sama7g5-xisc e1408000.xisc: Stats device registered as video1
+[    8.244850] rv3029 0-0056: registered as rtc2
+[   10.500981] atmel_usart_serial atmel_usart_serial.5.auto: using dma1chan2 for rx DMA transfers
+[   10.583416] atmel_usart_serial atmel_usart_serial.5.auto: using dma1chan3 for tx DMA transfers
+[   10.651792] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   10.687992] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   10.826266] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   10.833594] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   10.867005] configfs-gadget.g1 gadget.0: HOST MAC 72:0a:ee:21:9e:e5
+[   10.871958] configfs-gadget.g1 gadget.0: MAC 42:f6:60:9e:d9:31
+[   12.445432] systemd-journald[79]: Time jumped backwards, rotating.
+[   16.000020] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   16.000134] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   17.741566] EXT4-fs (mmcblk1p3): mounted filesystem 11a550f4-dff3-48f7-b101-595aa08229b6 r/w with ordered data mode. Quota mode: disabled.
+[   21.071579] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   21.071701] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   26.132365] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   26.132469] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   31.169804] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   31.169910] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   31.845991] LDO2: disabling
+[   36.223071] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   36.223173] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+[   41.261305] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan4 for rx DMA transfers
+[   41.261409] atmel_usart_serial atmel_usart_serial.2.auto: using dma1chan5 for tx DMA transfers
+root@dal-obc:~# s
+Display all 130 possibilities? (y or n)
+root@dal-obc:~# systemctl status dal_obc_fsw
+● dal_obc_fsw.service - BEE-DAL OBC flight software
+     Loaded: loaded (/usr/lib/systemd/system/dal_obc_fsw.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2025-01-08 18:23:05 UTC; 21h left
+    Process: 172 ExecStartPre=/bin/mkdir -p /home/root/tmp/run/dal_obc_fsw (code=exited, status=0/SUCCESS)
+    Process: 187 ExecStartPre=/bin/mkdir -p /home/root/var/dal_obc_fsw (code=exited, status=0/SUCCESS)
+   Main PID: 198 (dal_obc_fsw)
+        CPU: 274ms
+     CGroup: /system.slice/dal_obc_fsw.service
+             └─198 /home/root/tools/bin/dal_obc_fsw
+
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [HK] Polling /run/dal/dal_obc_fsw/obc_data.json every second
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [MAIN] Starting BEE-DAL TMTC service...
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [BEE-DAL] RX thread started on /dev/ttyS1
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [BEE-DAL] Started
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [EXP-FLOW] collecting cached flow samples to /home/bee/data/logs/hk/HK2_YYYYMMDD.csv every 5 s
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [EXP-DATA] collecting table-6 objects to /home/bee/data
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [MAIN] ---------> Run
+Jan 08 18:23:05 dal-obc dal_obc_fsw[198]: [MAIN] sd_notify READY=1 sent to systemd
+Jan 07 20:30:15 dal-obc dal_obc_fsw[198]: [HK] OBC snapshot unavailable or stale
+Jan 07 20:31:13 dal-obc dal_obc_fsw[198]: [STATUS] dal_obc_fsw alive, tick=60
+root@dal-obc:~# picocom /dev/ttyS4 -b 250000
+picocom v2023-04
+
+port is        : /dev/ttyS4
+flowcontrol    : none
+baudrate is    : 250000
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+txdelay is     : 0 ns
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+hangup is      : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        :
+omap is        :
+emap is        : crcrlf,delbs,
+logfile is     : none
+initstring     : none
+exit_after is  : not set
+exit is        : no
+
+Type [C-a] [C-h] to see available commands
+Terminal ready
+
+DEBUG@MCU:~ $
+DEBUG@MCU:~ $
+DEBUG@MCU:~ $ ntc_read_all
+Temperature Data
+NTC[0] : -71.80 C age=70 ms raw=6
+NTC[1] : -71.80 C age=70 ms raw=9
+NTC[2] : -60.97 C age=70 ms raw=20
+NTC[3] : -61.59 C age=70 ms raw=20
+BOARD_TEMP : 25.91 C age=70 ms raw=942
+DEBUG@MCU:~ $
+Terminating...
+Thanks for using picocom
+root@dal-obc:~#
+root@dal-obc:~#
+root@dal-obc:~#

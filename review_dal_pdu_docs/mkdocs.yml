@@ -1,0 +1,36 @@
+site_name: DAL_PDU Hardware Design Review
+site_description: Page-by-page schematic, BOM, power, MCU, interface, and connector review
+docs_dir: docs
+theme:
+  name: readthedocs
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
+  - javascripts/mermaid.js
+nav:
+  - Review summary: index.md
+  - Issue register: issue_register.md
+  - Review basis: review_basis.md
+  - Hardware architecture: architecture_review.md
+  - Power supply: power_review.md
+  - MCU and GPIO: mcu_gpio_review.md
+  - Interfaces and data paths: interfaces_review.md
+  - Connectors: connector_review.md
+  - BOM and capacitors: bom_review.md
+  - References: references.md
+  - Page reviews:
+      - Page index: page_index.md
+      - 01 Cover: pages/page_01_cover_review.md
+      - 02 eFuse: pages/page_02_efuse_review.md
+      - 03 Buck 5 V: pages/page_03_buck_5v_review.md
+      - 04 Buck 5-12 V: pages/page_04_buck_5_12v_review.md
+      - 05 MCU: pages/page_05_mcu_review.md
+      - 06 CAN: pages/page_06_can_review.md
+      - 07 RS-485: pages/page_07_rs485_review.md
+      - 08 Power monitor: pages/page_08_power_monitor_review.md
+      - 09 Temperature sensor: pages/page_09_temperature_review.md
+      - 10 RS-232: pages/page_10_rs232_review.md
+      - 11 Watchdog: pages/page_11_watchdog_review.md
+      - 12 I2C: pages/page_12_i2c_review.md
+      - 13 LEDs: pages/page_13_led_review.md
+      - 14 Connectors: pages/page_14_connectors_review.md
+      - 15 Mounting holes: pages/page_15_mounting_review.md

@@ -1,0 +1,50 @@
+site_name: DAL_EXP Hardware Design Review
+site_description: Schematic, BOM, MCU, power, interface, and connector review
+docs_dir: docs
+theme:
+  name: readthedocs
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
+  - javascripts/mermaid.js
+nav:
+  - Review summary: index.md
+  - IGRVT-50 requirements compliance: requirements_compliance.md
+  - Hardware architecture: architecture_review.md
+  - Power supply: power_review.md
+  - MCU / SAMV71: mcu_review.md
+  - GPIO and pin mapping: gpio_review.md
+  - Interfaces and data paths: interfaces_review.md
+  - OBC-to-EXP PC104: pc104_interconnect_review.md
+  - Motor and actuator drivers: motor_driver_review.md
+  - BOM and capacitors: bom_review.md
+  - Page reviews:
+      - Page index: page_index.md
+      - 01 INDEX: pages/page_01_index_review.md
+      - 02 POWER_TREE: pages/page_02_power_tree_review.md
+      - 03 BLOCK_DIAGRAM: pages/page_03_block_diagram_review.md
+      - 04 POWER: pages/page_04_power_review.md
+      - 05 POWER_EFUSE: pages/page_05_power_efuse_review.md
+      - 06 POWER_MEASUREMENT: pages/page_06_power_measurement_review.md
+      - 07 FUNCTION_EFUSE: pages/page_07_function_efuse_review.md
+      - 08 MCU: pages/page_08_mcu_review.md
+      - 09 CAN: pages/page_09_can_review.md
+      - 10 PRAM_RTC_WDT: pages/page_10_pram_rtc_wdt_review.md
+      - 11 CONSOLE: pages/page_11_console_review.md
+      - 12 RS485_R232: pages/page_12_rs485_rs232_review.md
+      - 13 FLOW_Sensor: pages/page_13_flow_sensor_review.md
+      - 14 I2C_Sensor_OnBoard: pages/page_14_i2c_sensor_review.md
+      - 15 HD_PUMP: pages/page_15_hd_pump_review.md
+      - 16 SOLENOID_HB_1: pages/page_16_solenoid_review.md
+      - 17 CAM_CONNECTOR: pages/page_17_cam_connector_review.md
+      - 18 IR_LED: pages/page_18_ir_led_review.md
+      - 19 HEATER: pages/page_19_heater_review.md
+      - 20 NTC: pages/page_20_ntc_review.md
+      - 21 LIMIT_SENSORS: pages/page_21_limit_sensors_review.md
+      - 22 HALF_BRIDGE_DRIVER: pages/page_22_half_bridge_review.md
+      - 23 STEP_MOTOR_DRIVER_1: pages/page_23_stepper_1_review.md
+      - 24 STEP_MOTOR_DRIVER_2: pages/page_24_stepper_2_review.md
+      - 25 STEP_MOTOR_ISOLATOR_INPUT: pages/page_25_stepper_isolator_review.md
+      - 26 CONNECTOR_INTERFACE: pages/page_26_connector_review.md
+      - 27 MOUNTING_HOLE: pages/page_27_mounting_review.md
+      - 28 BUBBLE_DETECT: pages/page_28_bubble_detect_review.md
+      - 29 BURN_WIRE: pages/page_29_burn_wire_review.md

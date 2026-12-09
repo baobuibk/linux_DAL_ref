@@ -1,0 +1,3773 @@
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 E9 24 00 00 5B A9                  ......$..[.
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 67 E7 7E 67 00 00 00 00 01 01 01 00   ....g.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 67 E7 7E 67 00 00 00   ...`.....g.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 86 F7                              .......
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  67 E7 7E 67                                       g.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 67 E7 7E 67 89 9E                  .....g.~g..
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 116.27 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.20 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.43 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 8.54 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.13 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 5.36 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 20.43 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  EB 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 EB 24 00 00 33 44                  ......$..3D
+[RX] processed in 0.33 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 69 E7 7E 67 00 00 00 00 01 01 01 00   ....i.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 69 E7 7E 67 00 00 00   ...`.....i.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 D9 7D                              ......}
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  69 E7 7E 67                                       i.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 69 E7 7E 67 D3 3C                  .....i.~g.<
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 114.99 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 44.08 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 7.51 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.62 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.58 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.31 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  ED 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 ED 24 00 00 AA 63                  ......$...c
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 6B E7 7E 67 00 00 00 00 01 01 01 00   ....k.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 6B E7 7E 67 00 00 00   ...`.....k.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 CB 23                              ......#
+[RX] processed in 0.42 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  6B E7 7E 67                                       k.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 6B E7 7E 67 BB D1                  .....k.~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 122.27 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.21 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 43.04 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.55 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.30 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.75 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 5.91 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  F0 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 F0 24 00 00 8B 41                  ......$...A
+[RX] processed in 0.33 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 6E E7 7E 67 00 00 00 00 01 01 01 00   ....n.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 6E E7 7E 67 00 00 00   ...`.....n.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 E6 B0                              .......
+[RX] processed in 0.36 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  6E E7 7E 67                                       n.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 6E E7 7E 67 FE 6D                  .....n.~g.m
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 01 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 01 00 00 00 18 00 7A CF      .............z.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 114.63 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 44.79 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 16.17 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.40 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 12.33 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 18.21 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  F2 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 F2 24 00 00 E3 AC                  ......$....
+[RX] processed in 0.30 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 70 E7 7E 67 00 00 00 00 01 01 01 00   ....p.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 70 E7 7E 67 00 00 00   ...`.....p.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 6B EA                              .....k.
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  70 E7 7E 67                                       p.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 70 E7 7E 67 03 D4                  .....p.~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 01 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 01 00 00 00 18 00 7A CF      .............z.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 111.61 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.21 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 41.02 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.93 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.70 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.09 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 16.08 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  F4 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 F4 24 00 00 7A 8B                  ......$..z.
+[RX] processed in 3.18 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 72 E7 7E 67 00 00 00 00 01 01 01 00   ....r.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 72 E7 7E 67 00 00 00   ...`.....r.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 79 B4                              .....y.
+[RX] processed in 0.43 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  72 E7 7E 67                                       r.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 72 E7 7E 67 6B 39                  .....r.~gk9
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 01 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 01 00 00 00 18 00 7A CF      .............z.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 109.74 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.18 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.51 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.07 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 16.36 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.08 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.32 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  F7 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 F7 24 00 00 A6 10                  ......$....
+[RX] processed in 3.17 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 75 E7 7E 67 00 00 00 00 01 01 01 00   ....u.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 75 E7 7E 67 00 00 00   ...`.....u.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 46 79                              .....Fy
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  75 E7 7E 67                                       u.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 75 E7 7E 67 46 68                  .....u.~gFh
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 117.21 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.94 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 5.36 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 12.41 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 19.08 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 8.82 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  F9 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 F9 24 00 00 FC B2                  ......$....
+[RX] processed in 3.68 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 77 E7 7E 67 00 00 00 00 01 01 01 00   ....w.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 77 E7 7E 67 00 00 00   ...`.....w.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 54 27                              .....T'
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  77 E7 7E 67                                       w.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 77 E7 7E 67 2E 85                  .....w.~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 118.86 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.17 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.16 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  E0                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 E0 DE 1C                           ........
+[RX] processed in 2083.58 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.60 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.45 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 21.25 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.64 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  FC 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 FC 24 00 00 B9 0E                  ......$....
+[RX] processed in 0.33 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 7A E7 7E 67 00 00 00 00 01 01 01 00   ....z.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 7A E7 7E 67 00 00 00   ...`.....z.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 10 DC                              .......
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  7A E7 7E 67                                       z.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 7A E7 7E 67 A8 BC                  .....z.~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 116.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.45 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 18.17 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.25 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 8.88 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 26.98 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  FE 24 00 00                                       .$..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 FE 24 00 00 D1 E3                  ......$....
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 7C E7 7E 67 00 00 00 00 01 01 01 00   ....|.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 7C E7 7E 67 00 00 00   ...`.....|.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 26 3E                              .....&>
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  7C E7 7E 67                                       |.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 7C E7 7E 67 31 9B                  .....|.~g1.
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 115.26 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.16 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 44.57 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.89 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.12 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.08 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.97 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  00 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 00 25 00 00 F6 E9                  ......%....
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 7E E7 7E 67 00 00 00 00 01 01 01 00   ....~.~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 7E E7 7E 67 00 00 00   ...`.....~.~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 34 60                              .....4`
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  7E E7 7E 67                                       ~.~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 7E E7 7E 67 59 76                  .....~.~gYv
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 124.02 ms
+[STATUS] dal_obc_fsw alive, tick=6000
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.19 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 43.64 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 7.06 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 22.02 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 12.81 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.86 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  02 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 02 25 00 00 9E 04                  ......%....
+[RX] processed in 1.82 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 80 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 80 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 41 1E                              .....A.
+[RX] processed in 0.42 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  80 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 80 E7 7E 67 4E 4B                  .......~gNK
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 122.00 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.17 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.17 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  E0                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 E0 DE 1C                           ........
+[RX] processed in 45.20 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.55 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 5.54 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 21.97 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.06 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  04 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 04 25 00 00 07 23                  ......%...#
+[RX] processed in 0.35 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 82 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 82 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 53 40                              .....S@
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  82 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 82 E7 7E 67 26 A6                  .......~g&.
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 117.44 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 47.96 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.31 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.16 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.55 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.46 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  07 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 07 25 00 00 DB B8                  ......%....
+[RX] processed in 0.35 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 85 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 85 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 6C 8D                              .....l.
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  85 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 85 E7 7E 67 0B F7                  .......~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 110.83 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.27 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.19 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 16.67 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.83 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.59 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 20.78 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  09 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 09 25 00 00 81 1A                  ......%....
+[RX] processed in 0.31 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 87 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 87 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 7E D3                              .....~.
+[RX] processed in 0.41 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  87 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 87 E7 7E 67 63 1A                  .......~gc.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 115.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.20 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 43.89 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 8.27 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 24.27 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 19.87 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.88 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  0B 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 0B 25 00 00 E9 F7                  ......%....
+[RX] processed in 3.65 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 89 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 89 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 21 59                              .....!Y
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  89 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 89 E7 7E 67 39 B8                  .......~g9.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 123.80 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 44.47 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 8.72 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.78 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 19.75 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.57 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  0D 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 0D 25 00 00 70 D0                  ......%..p.
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 8B E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 8B E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 33 07                              .....3.
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  8B E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 8B E7 7E 67 51 55                  .......~gQU
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 113.29 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 43.65 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.98 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.88 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0xFF (ERR)  ERRCODE=0x03  payload_len=0
+[TX] frame (7 bytes):
+    0000  A5 FF 03 00 00 FF FF                              .......
+[RX] processed in 1255.31 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 7.07 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  0F 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 0F 25 00 00 18 3D                  ......%...=
+[RX] processed in 0.32 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 8D E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 8D E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 05 E5                              .......
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  8D E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 8D E7 7E 67 C8 72                  .......~g.r
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 114.38 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.20 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.27 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 43.96 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.68 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 18.11 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.37 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.38 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  12 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 12 25 00 00 39 1F                  ......%..9.
+[RX] processed in 0.35 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 90 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 90 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 93 CE                              .......
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  90 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 90 E7 7E 67 E9 50                  .......~g.P
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.16 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 117.53 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 47.22 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.79 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 19.51 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.32 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.17 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  14 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 14 25 00 00 A0 38                  ......%...8
+[RX] processed in 0.33 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 92 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 92 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 81 90                              .......
+[RX] processed in 0.35 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  92 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 92 E7 7E 67 81 BD                  .......~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 119.47 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.19 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.19 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 39.06 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 12.80 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.71 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 24.73 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.54 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  16 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 16 25 00 00 C8 D5                  ......%....
+[RX] processed in 1.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 94 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 94 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 B7 72                              ......r
+[RX] processed in 0.35 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  94 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 94 E7 7E 67 18 9A                  .......~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.09 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 118.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.16 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 38.20 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.12 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.15 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.45 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.16 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  18 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 18 25 00 00 92 77                  ......%...w
+[RX] processed in 0.33 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 96 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 96 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 A5 2C                              ......,
+[RX] processed in 0.36 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  96 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 96 E7 7E 67 70 77                  .......~gpw
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 01 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 01 00 18 00 6E FC      .............n.
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 110.45 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.21 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 44.72 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 16.90 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.40 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.76 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 20.05 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  1A 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 1A 25 00 00 FA 9A                  ......%....
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 98 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 98 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 FA A6                              .......
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  98 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 98 E7 7E 67 2A D5                  .......~g*.
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 01 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 01 00 18 00 6E FC      .............n.
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 112.84 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.65 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  E0                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 E0 DE 1C                           ........
+[RX] processed in 45.47 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.42 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.31 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 13.72 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 9.73 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  1C 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 1C 25 00 00 63 BD                  ......%..c.
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 9B E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 9B E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 E1 D7                              .......
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  9B E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 9B E7 7E 67 F6 4E                  .......~g.N
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 01 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 01 00 18 00 6E FC      .............n.
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 127.81 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.12 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 41.30 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.25 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0xFF (ERR)  ERRCODE=0x01  payload_len=0
+[TX] frame (7 bytes):
+    0000  A5 FF 01 00 00 FF FF                              .......
+[RX] processed in 25.71 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.38 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 24.53 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  1F 25 00 00                                       .%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 1F 25 00 00 BF 26                  ......%...&
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 9D E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 9D E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 D7 35                              ......5
+[RX] processed in 0.38 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  9D E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 9D E7 7E 67 6F 69                  .......~goi
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 112.45 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.18 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.13 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 42.88 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 23.52 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.85 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.90 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 15.84 ms
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  21 25 00 00                                       !%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 21 25 00 00 0C A8                  .....!%....
+[RX] processed in 0.38 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 9F E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 9F E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 C5 6B                              ......k
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  9F E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 9F E7 7E 67 07 84                  .......~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 115.45 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.14 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 46.11 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.24 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 18.76 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 10.06 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 6.04 ms
+[EXP-DATA] saved /home/bee/data/logs/lwl/LWL_0108210120.bin (101 bytes, CRC32=45289F1B)
+[RX] frame (7 bytes):
+    0000  A5 00 00 00 00 FF FF                              .......
+[RX] TYPE=0x00  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x00 (echo TYPE)  ADDR=0x00  payload_len=4
+[TX] payload:
+    0000  23 25 00 00                                       #%..
+[TX] frame (11 bytes):
+    0000  A5 00 00 04 00 23 25 00 00 64 45                  .....#%..dE
+[RX] processed in 0.34 ms
+[RX] frame (7 bytes):
+    0000  A5 01 00 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x00  payload_len=96
+[TX] payload:
+    0000  01 03 07 00 A1 E7 7E 67 00 00 00 00 01 01 01 00   ......~g........
+    0010  00 00 01 00 31 36 44 37 33 30 36 43 00 00 00 00   ....16D7306C....
+    0020  00 00 00 00 00 00 00 00 02 01 01 01 00 01 00 00   ................
+    0030  66 39 31 36 61 34 39 2D 64 69 72 74 79 00 00 00   f916a49-dirty...
+    0040  00 00 00 00 03 01 01 00 00 00 01 00 00 00 00 00   ................
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+[TX] frame (103 bytes):
+    0000  A5 01 00 60 00 01 03 07 00 A1 E7 7E 67 00 00 00   ...`.......~g...
+    0010  00 01 01 01 00 00 00 01 00 31 36 44 37 33 30 36   .........16D7306
+    0020  43 00 00 00 00 00 00 00 00 00 00 00 00 02 01 01   C...............
+    0030  01 00 01 00 00 66 39 31 36 61 34 39 2D 64 69 72   .....f916a49-dir
+    0040  74 79 00 00 00 00 00 00 00 03 01 01 00 00 00 01   ty..............
+    0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+    0060  00 00 00 00 00 CD 80                              .......
+[RX] processed in 0.37 ms
+[RX] frame (15 bytes):
+    0000  A5 01 01 08 00 01 00 00 00 00 00 00 00 ED 76      ..............v
+[RX] TYPE=0x01  ADDR=0x01  LENGTH=8
+[RX] payload:
+    0000  01 00 00 00 00 00 00 00                           ........
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x01  payload_len=4
+[TX] payload:
+    0000  A1 E7 7E 67                                       ..~g
+[TX] frame (11 bytes):
+    0000  A5 01 01 04 00 A1 E7 7E 67 B4 0A                  .......~g..
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 02 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x02  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x02  payload_len=8
+[TX] payload:
+    0000  FF FF 00 00 00 00 18 00                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 02 08 00 FF FF 00 00 00 00 18 00 DA 8A      ...............
+[RX] processed in 0.10 ms
+[RX] frame (7 bytes):
+    0000  A5 01 12 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x12  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x12  payload_len=6
+[TX] payload:
+    0000  00 00 00 00 80 80                                 ......
+[TX] frame (13 bytes):
+    0000  A5 01 12 06 00 00 00 00 00 80 80 00 84            .............
+[RX] processed in 117.58 ms
+[RX] frame (7 bytes):
+    0000  A5 01 15 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x15  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x15  payload_len=8
+[TX] payload:
+    0000  00 00 00 00 00 00 80 80                           ........
+[TX] frame (15 bytes):
+    0000  A5 01 15 08 00 00 00 00 00 00 00 80 80 2E BB      ...............
+[RX] processed in 0.11 ms
+[RX] frame (7 bytes):
+    0000  A5 01 18 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x18  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x18  payload_len=16
+[TX] payload:
+    0000  00 00 01 01 00 00 00 00 00 00 00 00 00 97 A3 00   ................
+[TX] frame (23 bytes):
+    0000  A5 01 18 10 00 00 00 01 01 00 00 00 00 00 00 00   ................
+    0010  00 00 97 A3 00 8C E1                              .......
+[RX] processed in 0.20 ms
+[RX] frame (7 bytes):
+    0000  A5 01 1B 00 00 FF FF                              .......
+[RX] TYPE=0x01  ADDR=0x1B  LENGTH=0
+[TX] ACK/ERR=0x01 (echo TYPE)  ADDR=0x1B  payload_len=16
+[TX] payload:
+    0000  21 13 1F 88 00 00 00 00 00 00 00 00 00 00 00 00   !...............
+[TX] frame (23 bytes):
+    0000  A5 01 1B 10 00 21 13 1F 88 00 00 00 00 00 00 00   .....!..........
+    0010  00 00 00 00 00 F5 CA                              .......
+[RX] processed in 0.15 ms
+[RX] frame (7 bytes):
+    0000  A5 02 00 00 00 FF FF                              .......
+[RX] TYPE=0x02  ADDR=0x00  LENGTH=0
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x00  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 00 01 00 00 F0 E1                           ........
+[RX] processed in 48.22 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  00                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 14.47 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 01 D1 F1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  01                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 19.97 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 02 B2 C1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  02                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 11.39 ms
+[RX] frame (8 bytes):
+    0000  A5 02 04 01 00 03 93 D1                           ........
+[RX] TYPE=0x02  ADDR=0x04  LENGTH=1
+[RX] payload:
+    0000  03                                                .
+[TX] ACK/ERR=0x02 (echo TYPE)  ADDR=0x04  payload_len=1
+[TX] payload:
+    0000  00                                                .
+[TX] frame (8 bytes):
+    0000  A5 02 04 01 00 00 F0 E1                           ........
+[RX] processed in 7.61 ms
+^C
